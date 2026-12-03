@@ -1,0 +1,112 @@
+{
+  "case_id": "example-latex-001",
+  "status": "complete",
+  "generated_at": "2026-12-03T08:11:51Z",
+  "_contract_key": "output_contract",
+  "draft_tex": {
+    "file": "/app/output/main.tex",
+    "content": "...(示意, 略)"
+  },
+  "fact_sources": {
+    "file": "/app/output/facts.json",
+    "content": "...(示意, 略)"
+  },
+  "changes": "# 修改记录（示例）\n- main.tex:6 R&D → R\\&D（编译修复：Misplaced alignment tab）\n- 导言区新增 booktabs、natbib（编译修复：Undefined control sequence \\toprule / \\cite）\n- 删除对不存在文件 sections/results 的 \\input 与不存在标签的 \\ref（静态检查）\n- 删除不存在的引用 \\cite{missing2020}（静态检查）\n",
+  "uncertainties": [
+    "# 需人工确认（示例）",
+    "- 作者信息：材料未提供"
+  ],
+  "artifacts": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 361
+    },
+    {
+      "file": "UNCERTAINTIES.md",
+      "bytes": 63
+    },
+    {
+      "file": "facts.json",
+      "bytes": 422
+    },
+    {
+      "file": "main.tex",
+      "bytes": 733
+    },
+    {
+      "file": "refs.bib",
+      "bytes": 189
+    }
+  ],
+  "sources": [
+    {
+      "value": "1.42",
+      "unit": "S/m",
+      "claim": "样品 A 电导率",
+      "source": "materials/notes.md › 实验记录 2026-03 › 第 2 行"
+    },
+    {
+      "value": "0.87",
+      "unit": "S/m",
+      "claim": "样品 B 电导率",
+      "source": "materials/notes.md 第 2 行"
+    },
+    {
+      "value": "0.03",
+      "claim": "三次重复测量标准差",
+      "source": "materials/notes.md 第 3 行"
+    },
+    {
+      "value": "350",
+      "unit": "°C",
+      "claim": "退火温度",
+      "source": "materials/notes.md 第 4 行"
+    }
+  ],
+  "build": {
+    "ok": true,
+    "status": "success",
+    "engine": {
+      "name": "xelatex",
+      "version": "XeTeX 3.141592653-2.6-0.999993 (TeX Live 2022/dev/Debian)",
+      "reason": "source uses fontspec/xeCJK/ctex/polyglossia"
+    },
+    "pages": 1,
+    "engine_passes": 3,
+    "bib_passes": 1,
+    "final_errors": 0,
+    "final_warnings": 0,
+    "undefined_refs": [],
+    "undefined_citations": [],
+    "rerun_needed": false,
+    "pdf": "main.pdf",
+    "fix_suggestions": [],
+    "report_file": "/tmp/w_build.json"
+  },
+  "environment": {
+    "texlive": "TeX Live 2022/dev/Debian",
+    "packages_used": [
+      "amsmath",
+      "booktabs",
+      "natbib"
+    ],
+    "package_availability": {
+      "amsmath": "ok",
+      "booktabs": "ok",
+      "natbib": "ok"
+    },
+    "graphics_missing": [],
+    "tools": {
+      "pdflatex": true,
+      "xelatex": true,
+      "lualatex": true,
+      "bibtex": true,
+      "biber": false,
+      "kpsewhich": true,
+      "pdftotext": true,
+      "pdfinfo": true
+    }
+  },
+  "_missing_fields": [],
+  "_example_note": "示例输出, 仅示意结构与接口, 非正式案例结果"
+}

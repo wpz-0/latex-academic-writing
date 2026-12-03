@@ -1,0 +1,31 @@
+\documentclass{ctexart}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{natbib}
+\bibliographystyle{plainnat}
+\title{退火氧化物电导率：方法与结果}
+\author{作者信息待确认}
+\begin{document}
+\maketitle
+\section{方法}
+样品在 350 °C 退火 2 h，R\&D 对比见下文。
+\begin{table}[tbp]
+\centering
+\begin{tabular}{lcc}
+\toprule
+样品 & 电导率 (S/m) & 标准差 \\
+\midrule
+A & 1.42 & 0.03 \\
+B & 0.87 & 0.03 \\
+\bottomrule
+\end{tabular}
+\caption{电导率结果}
+\label{tab:cond}
+\end{table}
+\begin{equation}
+\sigma = \frac{L}{R A}
+\label{eq:sigma}
+\end{equation}
+按式~\eqref{eq:sigma} 计算，结果见表~\ref{tab:cond}，与文献 \cite{zhang2024} 一致。
+\bibliography{refs}
+\end{document}

@@ -1,0 +1,13 @@
+{
+  "case_id": "example-latex-001",
+  "task": "根据 materials/notes.md 的实验记录撰写中文“方法与结果”章节（ctexart），包含一个三线表、一个可引用的编号公式，引用 refs.bib 中的文献，编译为 PDF。所有数字必须来自材料。",
+  "audience": "期刊审稿人",
+  "genre": "方法与结果章节",
+  "format_constraints": ["ctexart", "xelatex", "三线表", "公式需编号并可引用"],
+  "output_contract": [
+    {"name": "draft_tex", "description": "可编译的 .tex 源码路径"},
+    {"name": "fact_sources", "description": "数字/论断到材料的映射"},
+    {"name": "changes", "description": "修改记录"},
+    {"name": "uncertainties", "description": "需人工确认项"}
+  ]
+}

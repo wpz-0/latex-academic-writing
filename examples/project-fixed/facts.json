@@ -1,0 +1,4 @@
+[{"value":"1.42","unit":"S/m","claim":"样品 A 电导率","source":"materials/notes.md › 实验记录 2026-03 › 第 2 行"},
+ {"value":"0.87","unit":"S/m","claim":"样品 B 电导率","source":"materials/notes.md 第 2 行"},
+ {"value":"0.03","claim":"三次重复测量标准差","source":"materials/notes.md 第 3 行"},
+ {"value":"350","unit":"°C","claim":"退火温度","source":"materials/notes.md 第 4 行"}]
